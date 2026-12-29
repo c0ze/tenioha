@@ -25,8 +25,8 @@ in the URL.
 The browser supports the bundled `../lib/list.ten` and `../lib/option.ten`
 imports. It does not upload or mount files from your computer. Custom modules
 can be used with the local CLI. User source and input stay in the browser;
-runtime assets are fetched from the site and jsDelivr, and fonts from Google
-Fonts. No execution server, analytics, or account is used.
+runtime assets are fetched from the site and jsDelivr, and fonts from
+`assets.gand.tr`. No execution server, analytics, or account is used.
 
 ## Implementation
 
